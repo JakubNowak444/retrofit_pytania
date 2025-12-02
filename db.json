@@ -1,0 +1,25 @@
+{
+  "pytania:":[
+    {
+      "tresc": "Stolicą Polski było",
+      "odpa": "Wilkowyje",
+      "odpb": "Gniezno",
+      "odpc": "Kowno",
+      "poprawna": 1
+    },
+    {
+      "tresc": "Największą planetą Układu Słonecznego jest",
+      "odpa": "Mars",
+      "odpb": "Jowisz",
+      "odpc": "Wenus",
+      "poprawna": 1
+    },
+    {
+      "tresc": "Twórcą teorii względności był",
+      "odpa": "Isaac Newton",
+      "odpb": "Albert Einstein",
+      "odpc": "Niels Bohr",
+      "poprawna": 1
+    }
+  ]
+}
